@@ -1,0 +1,163 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin-right: 15px;
+}
+
+.navbar a:hover {
+    color: #007bff;
+}
+
+.university-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 40px auto;
+    width: 80%;
+}
+
+.university-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.university-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.university-info {
+    padding: 20px;
+}
+
+.university-info h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.university-info p {
+    color: #555;
+}
+
+.read-more {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    background: #fafafa;
+    margin-top: 40px;
+}
+
+footer nav a {
+    color: #333;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer nav a:hover {
+    color: #007bff;
+}
+
+.post-container {
+    width: 80%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.post-container h1 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.post-container p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ABOUT PAGE STYLE */
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+}
+
+.profile-card {
+    width: 380px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.profile-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.profile-info h2 {
+    margin: 10px 0;
+    font-size: 24px;
+    color: #222;
+}
+
+.profile-info .bio {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.profile-info .nim {
+    font-size: 14px;
+    color: #777;
+}
